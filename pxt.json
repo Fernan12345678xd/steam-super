@@ -1,7 +1,7 @@
 {
     "name": "SuperBitV2",
     "version": "1.0.0",
-    "description": "Extension for YahBoom SuperBitV2",
+    "description": "Extensión para controlar motores, servos y LEDs con YahBoom SuperBitV2",
     "license": "MIT",
     "dependencies": {
         "core": "*",
@@ -11,6 +11,7 @@
     "files": [
         "README.md",
         "main.ts",
+        "SuperBitV2.ts",
         "_locales/zh-cn/SuperBitV2-strings.json",
         "_locales/zh-tw/SuperBitV2-strings.json"
     ],
